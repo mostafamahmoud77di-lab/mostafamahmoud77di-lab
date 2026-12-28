@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Mostafa Mahmoud Mounir 👋
 
-<!--
-**mostafamahmoud77di-lab/mostafamahmoud77di-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Data Analyst | BI Analyst | DEPI Graduate & Google Certified
 
-Here are some ideas to get you started:
+I turn raw data into clear, actionable business insights using **Power BI, Tableau, SQL, Python, and Excel**. Currently studying Management Information Systems (MIS) at El Shorouk Academy and actively looking for full-time **Junior Data Analyst / BI Analyst** opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Skills
+- **BI & Visualization:** Power BI (DAX, Power Query, Data Modeling), Tableau, Excel (Pivot Tables, Dashboards)
+- **Programming & Databases:** SQL, Python (Pandas, EDA)
+- **Core Strengths:** Data Cleaning, KPI Dashboards, Exploratory Data Analysis (EDA), Data Storytelling
+
+---
+
+### 🚀 Featured Projects
+- 📊 **[Global Macroeconomics Power BI Dashboard](https://github.com/mostafamahmoud77di-lab/Global-Macroeconomics-PowerBI-Dashboard)** — Interactive dashboard analyzing key global macroeconomic indicators.
+- 🚀 **Kickstarter Crowdfunding Analysis (Power BI)** — *Coming soon*
+- 📣 **Marketing Campaign Analysis (Power BI)** — *Coming soon*
+- 👥 **HR Analytics Dashboard (Tableau)** — *Coming soon*
+- 🗄️ **SQL Analysis & Dashboard** — *Coming soon*
+- 🐍 **Titanic Exploratory Data Analysis (Python)** — *Coming soon*
+
+---
+
+### 📜 Certifications
+- **Google Data Analytics Professional Certificate**
+- **Data Fundamentals** — IBM SkillsBuild
+- **Digital Egypt Pioneers Initiative (DEPI)** — Junior Data Analysis Track (Round 5 Graduate)
+- **Busuu English Level B2** (Upper-Intermediate)
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/mostafa-moner](https://www.linkedin.com/in/mostafa-moner)
+- **GitHub:** [github.com/mostafamahmoud77di-lab](https://github.com/mostafamahmoud77di-lab)
