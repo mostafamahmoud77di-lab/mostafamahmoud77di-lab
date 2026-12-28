@@ -6,32 +6,33 @@ I turn raw data into clear, actionable business insights using **Power BI, Table
 
 ---
 
-### 🛠️ Technical Skills
-- **BI & Visualization:** Power BI (DAX, Power Query, Data Modeling), Tableau, Excel (Pivot Tables, Dashboards)
-- **Programming & Databases:** SQL, Python (Pandas, EDA)
-- **Core Strengths:** Data Cleaning, KPI Dashboards, Exploratory Data Analysis (EDA), Data Storytelling
+## 🛠️ Technical Skills
+
+* **BI & Visualization:** Power BI (DAX, Power Query, Data Modeling), Tableau, Excel (Pivot Tables, Dashboards)
+* **Programming & Databases:** SQL, Python (Pandas, EDA)
+* **Core Strengths:** Data Cleaning, KPI Dashboards, Exploratory Data Analysis (EDA), Data Storytelling
 
 ---
 
-### 🚀 Featured Projects
-- 📊 **[Global Macroeconomics Power BI Dashboard](https://github.com/mostafamahmoud77di-lab/Global-Macroeconomics-PowerBI-Dashboard)** — Interactive dashboard analyzing key global macroeconomic indicators.
-- 🚀 **Kickstarter Crowdfunding Analysis (Power BI)** — *Coming soon*
-- 📣 **Marketing Campaign Analysis (Power BI)** — *Coming soon*
-- 👥 **HR Analytics Dashboard (Tableau)** — *Coming soon*
-- 🗄️ **SQL Analysis & Dashboard** — *Coming soon*
-- 🐍 **Titanic Exploratory Data Analysis (Python)** — *Coming soon*
+## 🚀 Featured Projects
+
+* 🌍 **[Global Macroeconomics Power BI Dashboard](https://github.com/mostafamahmoud77di-lab/Global-Macroeconomics-PowerBI-Dashboard)** — 12-page interactive Power BI report comparing 259 countries across economy, trade, wealth, inflation, health, population, energy, and defense.
+
+> *More projects in Power BI, Tableau, SQL, and Python are currently being added.*
 
 ---
 
-### 📜 Certifications
-- **Google Data Analytics Professional Certificate**
-- **Data Fundamentals** — IBM SkillsBuild
-- **Digital Egypt Pioneers Initiative (DEPI)** — Junior Data Analysis Track (Round 5 Graduate)
-- **Busuu English Level B2** (Upper-Intermediate)
+## 📜 Certifications
+
+* **Google Data Analytics Professional Certificate**
+* **Data Fundamentals** — IBM SkillsBuild
+* **Digital Egypt Pioneers Initiative (DEPI)** — Junior Data Analysis Track (Round 5 Graduate)
+* **Busuu English Level B2** (Upper-Intermediate)
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/mostafa-moner](https://www.linkedin.com/in/mostafa-moner)
-- **GitHub:** [github.com/mostafamahmoud77di-lab](https://github.com/mostafamahmoud77di-lab)
-- **Email:** [mostafamahmoud77di@gmail.com](mailto:mostafamahmoud77di@gmail.com)
+## 📫 Connect with Me
+
+* **LinkedIn:** [linkedin.com/in/mostafa-moner](https://www.linkedin.com/in/mostafa-moner)
+* **GitHub:** [github.com/mostafamahmoud77di-lab](https://github.com/mostafamahmoud77di-lab)
+* **Email:** [mostafamahmoud77di@gmail.com](mailto:mostafamahmoud77di@gmail.com)
