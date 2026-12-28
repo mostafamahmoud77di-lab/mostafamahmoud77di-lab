@@ -34,3 +34,4 @@ I turn raw data into clear, actionable business insights using **Power BI, Table
 ### 📫 Connect with Me
 - **LinkedIn:** [linkedin.com/in/mostafa-moner](https://www.linkedin.com/in/mostafa-moner)
 - **GitHub:** [github.com/mostafamahmoud77di-lab](https://github.com/mostafamahmoud77di-lab)
+- **Email:** [mostafamahmoud77di@gmail.com](mailto:mostafamahmoud77di@gmail.com)
