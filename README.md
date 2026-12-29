@@ -1,7 +1,7 @@
 # Hi there, I'm Mostafa Mahmoud Mounir 👋
 
 **Junior Data Analyst | SQL • Power BI • Python • Tableau • Excel**  
-MIS Student | DEPI Graduate | Based in Cairo, Egypt 🇪🇬
+MIS Student | DEPI Graduate | Based in Cairo, Egypt
 
 I transform raw data into clear business insights and interactive dashboards — focusing on clean data modeling, actionable recommendations, and answering real business questions. Currently seeking a full-time **Junior Data Analyst** role.
 
@@ -22,12 +22,12 @@ I transform raw data into clear business insights and interactive dashboards —
 
 | # | Project | Tools | Business Focus & Key Highlights |
 | :-: | :--- | :--- | :--- |
-| 1 | [**SQL-Retail-Sales-Analysis**](https://github.com/mostafamahmoud77di-lab/SQL-Retail-Sales-Analysis) | `T-SQL`, `SQL` | Retail sales analysis in T-SQL uncovering top products, sales trends, and customer segments. |
+| 1 | [**SQL-Retail-Sales-Analysis**](https://github.com/mostafamahmoud77di-lab/SQL-Retail-Sales-Analysis) | `T-SQL` | Retail sales analysis in T-SQL uncovering top products, sales trends, and customer segments. |
 | 2 | [**Global-Macroeconomics-PowerBI-Dashboard**](https://github.com/mostafamahmoud77di-lab/Global-Macroeconomics-PowerBI-Dashboard) | `Power BI` | Interactive 12-page executive dashboard analyzing global economic, demographic, trade, and energy indicators across 259 countries. |
 | 3 | [**Marketing-Campaign-Power-BI**](https://github.com/mostafamahmoud77di-lab/Marketing-Campaign-Power-BI) | `Power BI` | Power BI analysis evaluating which marketing campaigns, channels, and customer segments perform best. |
 | 4 | [**Kickstarter-Crowdfunding-Power-BI**](https://github.com/mostafamahmoud77di-lab/Kickstarter-Crowdfunding-Power-BI) | `Power BI` | Analyzing what separates funded from failed Kickstarter campaigns across categories, goals, and backer trends. |
-| 5 | [**HR-Analytics-Dashboard**](https://github.com/mostafamahmoud77di-lab/HR-Analytics-Dashboard) | `Data Visualization` | HR analytics dashboard exploring workforce demographics and where/why employees leave. |
-| 6 | [**Titanic-EDA-Python**](https://github.com/mostafamahmoud77di-lab/Titanic-EDA-Python) | `Python`, `Pandas`, `Matplotlib` | End-to-end EDA with missing-value imputation, IQR outlier checks, correlation analysis, and a **79.1%** rule-based baseline. |
+| 5 | [**HR-Analytics-Dashboard**](https://github.com/mostafamahmoud77di-lab/HR-Analytics-Dashboard) | `Tableau` | HR analytics dashboard exploring workforce demographics and factors linked to attrition. |
+| 6 | [**Titanic-EDA-Python**](https://github.com/mostafamahmoud77di-lab/Titanic-EDA-Python) | `Python`, `Pandas`, `Matplotlib` | End-to-end EDA with missing-value imputation, IQR outlier checks, correlation analysis, and a **79.1% accuracy** rule-based baseline. |
 
 ---
 
